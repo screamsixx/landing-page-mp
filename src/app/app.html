@@ -1,0 +1,12 @@
+<app-navbar />
+
+<main>
+  <app-hero />
+  <app-coverages (selectCoverage)="onSelectCoverage($event)" />
+  <app-process-advisor />
+  <app-personal-call [preselectedType]="selectedInsurance()" />
+  <app-office-location />
+  <app-faq />
+</main>
+
+<app-footer />
